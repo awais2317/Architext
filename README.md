@@ -42,7 +42,15 @@ cd Architext
 pip install -r requirements.txt
 ```
 
-3. Run the application:
+3. Configure your API key:
+```bash
+# Copy the example config file
+cp config.example.json config.json
+
+# Edit config.json and add your OpenAI API key
+```
+
+4. Run the application:
 ```bash
 python GUI.py
 ```
