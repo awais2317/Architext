@@ -8,9 +8,13 @@
 
 ## 🎥 Demo
 
-https://github.com/awais2317/Architext/assets/Architext%20Demo.mp4
+> **[📹 Click here to watch the Architext Demo Video](https://github.com/awais2317/Architext/raw/main/Architext%20Demo.mp4)**
 
-*Watch Architext in action - converting text prompts to architectural designs!*
+*See Architext in action - converting text prompts to architectural designs!*
+
+### Demo Screenshots
+<!-- Add screenshots here by dragging images into the repository -->
+Coming soon...
 
 ## ✨ Features
 
