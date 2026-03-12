@@ -1,0 +1,58 @@
+{
+  "LivingRoom": {
+    "num": 1,
+    "rooms": [
+      {
+        "name": "Living Room",
+        "link": [
+          [
+            "Kitchen"
+          ]
+        ],
+        "location": "center",
+        "size": "L"
+      }
+    ]
+  },
+  "Kitchen": {
+    "num": 1,
+    "rooms": [
+      {
+        "name": "Kitchen",
+        "link": [
+          [
+            "Living Room"
+          ]
+        ],
+        "location": "north",
+        "size": "M"
+      }
+    ]
+  },
+  "Bathroom": {
+    "num": 1,
+    "rooms": [
+      {
+        "name": "Bathroom",
+        "link": [
+          []
+        ],
+        "location": "east",
+        "size": "S"
+      }
+    ]
+  },
+  "MasterRoom": {
+    "num": 1,
+    "rooms": [
+      {
+        "name": "Master Bedroom",
+        "link": [
+          []
+        ],
+        "location": "south",
+        "size": "M"
+      }
+    ]
+  }
+}
